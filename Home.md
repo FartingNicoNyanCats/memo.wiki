@@ -4,7 +4,7 @@
 
 1- Installation de [guardian](https://github.com/f/guardian)
 
-2- Création du fichier de service 
+2- Création du fichier de service
 
 > /etc/systemd/system/crystal-deamon.service
 
@@ -32,34 +32,43 @@
 `remy ALL=NOPASSWD: /bin/systemctl start crystal-deamon`  
 `remy ALL=NOPASSWD: /bin/systemctl stop crystal-deamon`
 
+4- Ajout au fichier .guardian.yml 
 
+`---`  
+`files: ./templates/**/*.slang`  
+`run: sudo systemctl stop crystal-deamon && shards build && sudo systemctl start crystal-deamon`  
 
 
 ## Recompiler le sass
 
-Actualiser le sass
+1- Installation de [guardian](https://github.com/f/guardian)
+
+2- Installer bulma
+
+`npm install bulma`
+
+3- Ajout au fichier .guardian.yml
+
+`---`  
+`files: ./templates/**/*.sass`  
+`run: sassc templates/style.sass > public/assets/css/style.css`  
 
 
 
 
 
 
-Pour gérer la compilation automatique
-https://github.com/f/guardian
+
+en cours :
 
 Pour le rafraichissement des assets
 https://github.com/faustinoaq/kemal-watcher
 
 
+Javascript
+
 Init du projet
-
 https://bulma.io/documentation/customize/with-webpack/
-
-
-
-
-Pour lancer la compilation 
-
 npm run build
 
 
