@@ -8,36 +8,40 @@
 
 > /etc/systemd/system/crystal-deamon.service
 
+```bash
+[Unit]
+Description=deamon crystal dev
 
-`[Unit]`  
-`Description=deamon crystal dev`  
+[Service]
+RemainAfterExit=yes
+Environment=LD_LIBRARY_PATH=/usr/local/lib
+Type=simple
+WorkingDirectory=/home/remy/lalatest/frontd
+ExecStart=/home/remy/lalatest/frontd/bin/frontd
+User=remy
+RemainAfterExit=yes
+#SysVStartPriority=99
 
-`[Service]`  
-`RemainAfterExit=yes`  
-`Environment=LD_LIBRARY_PATH=/usr/local/lib`  
-`Type=simple`  
-`WorkingDirectory=/home/remy/lalatest/frontd`  
-`ExecStart=/home/remy/lalatest/frontd/bin/frontd`  
-`User=remy`  
-`RemainAfterExit=yes`  
-`#SysVStartPriority=99`  
-
-`[Install]`  
-`WantedBy=multi-user.target`
+[Install]
+WantedBy=multi-user.target
+```
 
 3- Création du fichier de gestion des droits su
 
 > /etc/sudoers.d/crystaldev 
 
-`remy ALL=NOPASSWD: /bin/systemctl start crystal-deamon`  
-`remy ALL=NOPASSWD: /bin/systemctl stop crystal-deamon`
+```bash
+remy ALL=NOPASSWD: /bin/systemctl start crystal-deamon  
+remy ALL=NOPASSWD: /bin/systemctl stop crystal-deamon
+```
 
 4- Ajout au fichier .guardian.yml 
 
-`---`  
-`files: ./templates/**/*.slang`  
-`run: sudo systemctl stop crystal-deamon && shards build && sudo systemctl start crystal-deamon`  
-
+```bash
+---
+files: ./templates/**/*.slang
+run: sudo systemctl stop crystal-deamon && shards build && sudo systemctl start crystal-deamon
+```
 
 ## Recompiler le sass
 
@@ -49,10 +53,11 @@
 
 3- Ajout au fichier .guardian.yml
 
-`---`  
-`files: ./templates/**/*.sass`  
-`run: sassc templates/style.sass > public/assets/css/style.css`  
-
+```bash
+---
+files: ./templates/**/*.sass
+run: sassc templates/style.sass > public/assets/css/style.css
+```
 
 
 
