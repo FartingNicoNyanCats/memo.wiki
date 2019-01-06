@@ -2,29 +2,38 @@
 
 ## Recompiler le slang
 
-Installation de [guardian](https://github.com/f/guardian)
-Création du fichier de service 
+1- Installation de [guardian](https://github.com/f/guardian)
+
+2- Création du fichier de service 
+
 > /etc/systemd/system/crystal-deamon.service
 
-`[Unit]
-Description=deamon of cristal dev
-#ConditionPathExists=/usr/sbin/commande
-[Service]
-RemainAfterExit=yes
-Environment=LD_LIBRARY_PATH=/usr/local/lib 
-#Type=forking
-Type=simple
-WorkingDirectory=/home/remy/lalatest/frontd
-ExecStart=/home/remy/lalatest/frontd/bin/frontd
-User=remy
-#TimeoutSec=0
-#StandardOutput=tty
-RemainAfterExit=yes
-#SysVStartPriority=99
-[Install]
-WantedBy=multi-user.target` 
 
-Technique utiliser : 
+`[Unit]`  
+`Description=deamon crystal dev`  
+
+`[Service]`  
+`RemainAfterExit=yes`  
+`Environment=LD_LIBRARY_PATH=/usr/local/lib`  
+`Type=simple`  
+`WorkingDirectory=/home/remy/lalatest/frontd`  
+`ExecStart=/home/remy/lalatest/frontd/bin/frontd`  
+`User=remy`  
+`RemainAfterExit=yes`  
+`#SysVStartPriority=99`  
+
+`[Install]`  
+`WantedBy=multi-user.target`
+
+3- Création du fichier de gestion des droits su
+
+> /etc/sudoers.d/crystaldev 
+
+`remy ALL=NOPASSWD: /bin/systemctl start crystal-deamon`  
+`remy ALL=NOPASSWD: /bin/systemctl stop crystal-deamon`
+
+
+
 
 ## Recompiler le sass
 
