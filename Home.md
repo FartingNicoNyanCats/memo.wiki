@@ -77,6 +77,22 @@ https://bulma.io/documentation/customize/with-webpack/
 npm run build
 
 
-Tuto wabpack
+Tuto webpack
 https://www.sitepoint.com/beginners-guide-webpack-module-bundling/
+
+
+npm install --save-dev lodash-es https://lodash.com/  
+npm install --save-dev style-loader css-loader sass-loader node-sass  
+npm install --save-dev file-loader  
+https://webpack.js.org/guides/asset-management/#loading-fonts  
+npm install --save-dev webpack-merge  
+npm install --save-dev extract-text-webpack-plugin@4.0.0-beta.0  
+https://webpack.js.org/plugins/extract-text-webpack-plugin/  
+npm install --save-dev html-webpack-plugin clean-webpack-plugin  
+npm install --save-dev webpack-dev-server  
+
+
+
+
+
 
