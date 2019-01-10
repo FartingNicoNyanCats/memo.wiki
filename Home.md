@@ -77,5 +77,6 @@ https://bulma.io/documentation/customize/with-webpack/
 npm run build
 
 
-
+Tuto wabpack
+https://www.sitepoint.com/beginners-guide-webpack-module-bundling/
 
