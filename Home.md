@@ -92,7 +92,3 @@ npm install --save-dev html-webpack-plugin clean-webpack-plugin
 npm install --save-dev webpack-dev-server  
 
 
-
-
-https://github.com/sveltejs/svelte
-
