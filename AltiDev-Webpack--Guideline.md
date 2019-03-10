@@ -27,7 +27,9 @@ pour lancer le serveur de developpement
 > npx serve
 
 
+compile 
 
+./node_modules/.bin/webpack webpack.prod.js
 
 
 ## Test
