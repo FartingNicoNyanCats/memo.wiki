@@ -15,6 +15,17 @@ Pour les installer
 > npm install
 
 
+Rappel il existe deux commandes car le fichier de sortie est différent en dev et en prod.
+
+npm run build >> plus long et optimisation de prod
+npm run develop >> rapide & debug
+
+
+pour lancer le serveur de developpement
+> cd dist/
+> npx serve
+
+
 
 
 
