@@ -16,4 +16,12 @@ initdb --locale fr_FR.UTF-8 -E UTF8 -D '/var/lib/postgres/data'
 
 systemctl start postgresql.service
 
+sudo -iu postgres
+
+createuser --interactive
+> test_pg_user
+
+createdb test_database
+
+
 
