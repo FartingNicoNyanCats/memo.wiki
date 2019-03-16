@@ -47,16 +47,17 @@ run: sudo systemctl stop crystal-deamon && shards build && sudo systemctl start 
 
 1- Installation de [guardian](https://github.com/f/guardian)
 
-2- Installer bulma
+2- Installer bulma & sass
 
 `npm install bulma`
+`npm install node-sass`
 
 3- Ajout au fichier .guardian.yml
 
 ```bash
 ---
 files: ./templates/**/*.sass
-run: sassc templates/style.sass > public/assets/css/style.css
+run: ./node_modules/.bin/node-sass templates/style.sass > public/assets/css/style.css
 ```
 
 
