@@ -4,6 +4,10 @@
 
 1- Installation de [guardian](https://github.com/f/guardian)
 
+Initialisation via 
+
+>$ guardian --init
+
 2- Création du fichier de service
 
 > /etc/systemd/system/crystal-deamon.service
@@ -42,6 +46,8 @@ remy ALL=NOPASSWD: /bin/systemctl stop crystal-deamon
 files: ./templates/**/*.slang
 run: sudo systemctl stop crystal-deamon && shards build && sudo systemctl start crystal-deamon
 ```
+5-  Lancer guardian
+>$ guardian
 
 ## Recompiler le sass
 
