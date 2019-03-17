@@ -44,7 +44,7 @@ remy ALL=NOPASSWD: /bin/systemctl stop crystal-deamon
 ```bash
 ---
 files: ./templates/**/*.slang
-run: sudo systemctl stop crystal-deamon && shards build && sudo systemctl start crystal-deamon
+run: sudo systemctl stop crystal-deamon && shards build -D dev && sudo systemctl start crystal-deamon
 ```
 5-  Lancer guardian
 >$ guardian
