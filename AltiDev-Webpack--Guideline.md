@@ -7,7 +7,6 @@ S'installe de preference sous arch avec
 ## Installer webpack
 
 [Tuto débutant](https://www.sitepoint.com/beginners-guide-webpack-module-bundling/)  
-[Tuto plus complet](https://www.valentinog.com/blog/webpack-tutorial/)
 
 A la racine du répertoire de developement 
 le fichier package.json contient la liste des dépendances du projets. 
