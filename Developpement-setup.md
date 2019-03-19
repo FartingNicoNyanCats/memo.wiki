@@ -79,3 +79,9 @@ https://github.com/faustinoaq/kemal-watcher
 
 https://bulma.io/documentation/customize/with-webpack/
 
+
+Lancer authd
+./bin/authd -g group -u passwd -K 123  
+
+Pour lancer frontd avec en lien 
+./bin/frontd -k ../../../authd/123 
