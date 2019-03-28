@@ -27,9 +27,13 @@ createdb test_database
 
 
 # PostGis memo
-
+Install :  
 https://wiki.archlinux.org/index.php/PostGIS  
 https://stackoverflow.com/questions/24981784/how-do-i-add-postgis-to-postgresql-pgadmin  
+
+Usage simple demo :
+
+détail techniques
 
 >pacamn -S  postgis
 
