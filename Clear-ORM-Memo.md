@@ -32,8 +32,10 @@ https://wiki.archlinux.org/index.php/PostGIS
 https://stackoverflow.com/questions/24981784/how-do-i-add-postgis-to-postgresql-pgadmin  
 
 Usage simple demo :
+https://www.vertabelo.com/blog/technical-articles/getting-started-with-postgis-your-first-steps-with-the-geography-data-type
 
 détail techniques
+https://blog.developpez.com/sqlpro/p9414/langage-sql-norme/sql_et_systeme_d_information_geographiqu
 
 >pacamn -S  postgis
 
