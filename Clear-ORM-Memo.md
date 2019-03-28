@@ -25,3 +25,23 @@ createdb test_database
 
 
 
+
+# PostGis memo
+
+https://wiki.archlinux.org/index.php/PostGIS  
+https://stackoverflow.com/questions/24981784/how-do-i-add-postgis-to-postgresql-pgadmin  
+
+>pacamn -S  postgis
+
+in psql
+>CREATE EXTENSION postgis;
+CREATE EXTENSION postgis_topology;
+
+GEOMETRY type pour géometrie plane
+
+GEOGRAPHY type pour géométire spaciale.
+
+
+
+
+
