@@ -17,7 +17,7 @@ créer le répertoire (a chaque fois)
 
 git clone https://github.com/FartingNicoNyanCats/authd
 
-avec les fichiers dans /authd/dev à la racine du projet lancer 
+avec les fichiers dans /authd/dev à la racine du [projet](https://github.com/FartingNicoNyanCats/memo) lancer via la commande
 
 ./bin/authd -g group -u passwd -K db-password-file
 
