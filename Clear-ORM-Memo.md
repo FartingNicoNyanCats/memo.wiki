@@ -2,7 +2,7 @@
 
 
 ### Rappel
-[Postgresl Setip](https://wiki.archlinux.org/index.php/PostgreSQL)
+[Postgresl Setup](https://wiki.archlinux.org/index.php/PostgreSQL)
 
 #### Installation  
 
