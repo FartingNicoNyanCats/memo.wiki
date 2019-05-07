@@ -2,7 +2,7 @@
 
 git clone https://git.karchnu.fr/JunkOS/libipc
 
-faire un 'make' pour installer les élements
+faire un 'make install' pour installer les élements
 
 créer le répertoire (a chaque fois) 
 /run/ipc
